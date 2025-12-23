@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Singles Empyre • Calendario Navideño</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --negro:#0b0b0b;
+      --rojo:#b11226;
+      --dorado:#d4af37;
+      --blanco:#f5f5f5;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+
+    body{
+      background:linear-gradient(180deg, #050505, #140404);
+      color:var(--blanco);
+      font-family:'Montserrat', sans-serif;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      padding:20px;
+    }
+
+    .container{
+      max-width:420px;
+      width:100%;
+    }
+
+    header{
+      text-align:center;
+      margin-bottom:24px;
+    }
+
+    header h1{
+      font-family:'Playfair Display', serif;
+      font-size:1.9rem;
+      color:var(--dorado);
+      letter-spacing:1px;
+    }
+
+    header p{
+      margin-top:6px;
+      font-size:0.9rem;
+      opacity:0.85;
+    }
+
+    .calendar{
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+
+    .card{
+      background:rgba(10,10,10,0.85);
+      border:1px solid rgba(212,175,55,0.35);
+      border-radius:18px;
+      padding:16px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.6);
+      position:relative;
+      overflow:hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover,
+    .card:active{
+      transform: scale(1.03);
+      box-shadow:0 16px 35px rgba(0,0,0,0.75);
+    }
+    }
+
+    .card::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg, transparent, rgba(212,175,55,0.15), transparent);
+      opacity:0.6;
+    }
+
+    .number{
+      font-family:'Playfair Display', serif;
+      font-size:1.6rem;
+      color:var(--rojo);
+    }
+
+    .title{
+      font-size:1.05rem;
+      font-weight:600;
+      margin-top:6px;
+      color:var(--blanco);
+    }
+
+    .desc{
+      margin-top:6px;
+      font-size:0.85rem;
+      opacity:0.9;
+      line-height:1.4;
+    }
+
+    .tag{
+      margin-top:10px;
+      display:inline-block;
+      font-size:0.7rem;
+      letter-spacing:1px;
+      padding:5px 10px;
+      border-radius:20px;
+      background:rgba(177,18,38,0.2);
+      border:1px solid rgba(177,18,38,0.6);
+      color:var(--rojo);
+    }
+
+    footer{
+      margin-top:28px;
+      text-align:center;
+      font-size:0.75rem;
+      opacity:0.9;
+    }
+
+    .ig-button{
+      display:inline-block;
+      margin-bottom:14px;
+      padding:12px 22px;
+      border-radius:30px;
+      background:linear-gradient(135deg, var(--rojo), #7a0c18);
+      color:var(--blanco);
+      text-decoration:none;
+      font-size:0.85rem;
+      letter-spacing:0.5px;
+      border:1px solid rgba(212,175,55,0.6);
+      box-shadow:0 8px 18px rgba(0,0,0,0.6);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .ig-button:hover,
+    .ig-button:active{
+      transform: scale(1.08);
+      box-shadow:0 14px 30px rgba(0,0,0,0.8);
+    }
+
+    footer span{
+      color:var(--dorado);
+    }
+
+    @media (min-width:600px){
+      .container{max-width:520px}
+      header h1{font-size:2.2rem}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Singles Empyre</h1>
+      <p>Calendario de Actividades • Edición Navideña</p>
+    </header>
+
+    <section class="calendar">
+      <div class="card">
+        <div class="number">01</div>
+        <div class="title">Actividad Pintar</div>
+        <div class="desc">
+          Los integrantes colorearán o crearán dibujos navideños y etiquetarán la cuenta oficial de <b>Singles Empyre</b> en Instagram.
+        </div>
+        <div class="tag">Creatividad • Navidad</div>
+      </div>
+
+      <div class="card">
+        <div class="number">02</div>
+        <div class="title">Actividad Sorpresa</div>
+        <div class="desc">
+          Actividad especial organizada por <b>Elías</b>. Mantente atento a las instrucciones.
+        </div>
+        <div class="tag">Sorpresa</div>
+      </div>
+
+      <div class="card">
+        <div class="number">03</div>
+        <div class="title">Amigo Secreto</div>
+        <div class="desc">
+          Dinámica de intercambio navideño entre los integrantes del grupo.
+        </div>
+        <div class="tag">Conexión • Elite</div>
+      </div>
+
+      <div class="card">
+        <div class="number">04</div>
+        <div class="title">Árbol Navideño</div>
+        <div class="desc">
+          Actividad en parejas para decorar el árbol navideño y creación de una esfera para el árbol grupal.
+        </div>
+        <div class="tag">Trabajo en Pareja</div>
+      </div>
+
+      <div class="card">
+        <div class="number">05</div>
+        <div class="title">Actividad Sorpresa Final</div>
+        <div class="desc">
+          Segunda actividad sorpresa organizada por <b>Elías</b> para cerrar el día.
+        </div>
+        <div class="tag">Final Especial</div>
+      </div>
+    </section>
+
+    <footer>
+      <a class="ig-button" href="https://ig.me/j/AbbOGyRHpXwI4uZ_/" target="_blank">
+        Entrar al grupo oficial de Singles Empyre
+      </a>
+      <p>Singles Empyre • <span>Navidad Elegante</span></p>
+    </footer>
+  </div>
+</body>
+</html>
